@@ -1,0 +1,30 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px; /* Positions it in the "Upper Middle" */
+}
+
+.student-name {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-size: 1.8rem; /* Scaled down from 2.5rem */
+}
+
+.pink-square {
+  background-color: #FFC0CB;
+  width: 220px; /* Scaled down from 300px */
+  height: 220px;
+  border: 2px solid black; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.subject-text {
+  font-family: Arial, sans-serif;
+  font-size: 1.1rem; /* Scaled down from 1.5rem */
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
